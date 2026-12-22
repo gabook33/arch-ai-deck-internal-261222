@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # 구간(Range) 요청을 지원하는 간단한 정적 서버 — 아이패드 사파리 동영상 재생·탐색용
-# 건축 AI 전환 발표덱 · 내부용 01-03 AI 관련 국비사업 전용: 인수 없이 실행하면 이 파일이 있는 폴더를 8043 포트로 엶
+# 건축 AI 전환 발표덱 · 내부용 01-03 AI관련 국비사업 전용: 인수 없이 실행하면 이 파일이 있는 폴더를 8043 포트로 엶
 import os, sys, re, urllib.parse
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 
